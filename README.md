@@ -7,7 +7,7 @@
 
 ActionScript · SWF resources · Desktop FFDec workspace
 
-[Download APK](../../releases/latest/download/FFDec-Android.apk) · [All releases](../../releases) · [Report an issue](../../issues) · [Original FFDec](https://github.com/jindrapetrik/jpexs-decompiler)
+[Download APK](../../releases/latest/download/JPEXS.Free.Flash.Decompiler.apk) · [All releases](../../releases) · [Report an issue](../../issues) · [Original FFDec](https://github.com/jindrapetrik/jpexs-decompiler)
 
 **port made by f1ckingshit**  
 YouTube — **@f1ckingshit**
